@@ -19,7 +19,7 @@ describe("shout", () => {
 
     // 2. Act: run the code you're testing
     const result = shout(input);
-    console.log(result); // This will show up in the test output if you run `npm test`
+
     // 3. Assert: check you got the answer you expected
     expect(result).toBe("bye!");
   });
