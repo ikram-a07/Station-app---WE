@@ -1,19 +1,25 @@
-// Allows us to import the station data from the JSON file 
-import stations from "../data/stations.json" with { type: "json" };
-
-//We can then later export these functions into another file 
-
-//export function getAllStations(stations) {
-function AllStations() {
-    console.log("All stations:", stations);
+export function getAllStations(stations) {
+return stations;
 }
 
-AllStations();
-
-//}
-
- function getAllStationNames() {
-  console.log ( "All station names:", stations.map(station => station.name));
+export function searchStations(stations, stationIdentity) {
+    if (stationIdentity.toLowerCase() === stationIdentity) {
+        stationIdentity = stationIdentity.toUpperCase();
+    }
+    const station = stations.filter(station => station.name === stationIdentity || station.code === stationIdentity);
+    
+    if (station.length === 0) {
+        throw new Error("No stations found");
+    }
+    return station;
 }
 
-getAllStationNames();
+export function getStationByCity(stations, city) {
+    const stationCity = stations.filter(stationCity => stationCity.city === city);
+    console.log("Stations found in this city:", stationCity);
+
+    if (stationCity.length === 0) {
+        throw new Error ("No stations found in this city");
+    }
+    return stationCity;
+}
