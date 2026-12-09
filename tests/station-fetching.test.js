@@ -1,5 +1,4 @@
 import { describe, it, expect } from "vitest";
-
 import { getAllStations } from "../js/search.js";
 import { searchStations } from "../js/search.js";
 import { getStationByCity } from "../js/search.js";
@@ -10,8 +9,6 @@ import { getStationByCity } from "../js/search.js";
     { name: "Station C", code: "STC", city: "Tokyo" }
 ];
 
-const TestEmptyArray = [];
-
 describe("getAllStations", () => {
 
 it("returns all stations in the array", () => {
@@ -19,10 +16,6 @@ it("returns all stations in the array", () => {
     expect(getAllStations(TestStations)).toHaveLength(3);
   });
 })
-
-
-
-
 
 describe("searchStations", () => {
 
@@ -56,7 +49,3 @@ describe("searchStations", () => {
     });
 
  })
-
-
-
- 
