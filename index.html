@@ -14,12 +14,27 @@
 
       <!-- The search bar and button. js/main.js listens for this form being submitted. -->
       <form id="search-form">
-        <input id="search-input" type="search" placeholder="Station name or code" aria-label="Station name or code" autocomplete="off" />
+        <input id="search-input" type="search" placeholder="Station name/code or City" aria-label="Station name or code" autocomplete="off" />
         <button type="submit">Search</button>
       </form>
 
       <!-- Results are written in here by js/main.js. -->
       <div id="results"></div>
+
+      <template id="station-template">
+        <div class="station-result">
+          <h2 class="station-name"></h2>
+          <p><strong>Station code:</strong> <span class="station-code"></span></p>
+          <p><strong>City:</strong> <span class="station-city"></span></p>
+          <p><strong>Country:</strong> <span class="station-country"></span></p>
+          <p><strong>Platforms:</strong> <span class="station-platforms"></span></p>
+          <p><strong>Latitude:</strong> <span class="station-lat"></span></p>
+          <p><strong>Longitude:</strong> <span class="station-lng"></span></p>
+
+
+        </div>
+      </template>
+
     </main>
 
     <!-- Your JavaScript goes in js/main.js. Add the script tag for it here (ticket 03). -->

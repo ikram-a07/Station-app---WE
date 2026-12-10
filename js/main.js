@@ -1,17 +1,28 @@
-import stations from "./data/stations.json" assert { type: "json" };
-import getAllStations from "./search.js";
+console.log("main.js is running!");
 
-import AllStations from "./search.js";
-
-const allStations = getAllStations(stations);
+import stations from "../data/stations.json" with { type: "json" };
+import {getAllStations, searchStations, getStationByCity} from "./search.js";
 
 
-console.log("All stations:", allStations);
 
-// async function loadAllStations(){
-//     const response = await fetch("data/stations.json");
-//     const stations = await response.json();
-//     console.table(stations);
-// }
-// loadAllStations();
+
+
+
+
+
+
+
+
+
+ //const allStations = getAllStations(stations);
+
+
+//console.log("All stations:", allStations);
+
+//    async function loadAllStations(){
+//        const response = await fetch("data/stations.json");
+//       const stations = await response.json();
+//       console.table(stations);
+//  }
+//    loadAllStations();
 
